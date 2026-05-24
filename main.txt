@@ -1,0 +1,1 @@
+provisioner "local-exec" { command = "${var.user_input}" }
